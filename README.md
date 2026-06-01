@@ -17,6 +17,10 @@ represent a snapshot of work that's expected to move on.
 
 - `ds4/` — reports and notes related to the [ds4](https://github.com/antirez/ds4)
   inference engine and the [Entrpi/ds4](https://github.com/Entrpi/ds4) fork.
+- `deep-swe-minimax-m3/` — independent pass@1 measurement of MiniMax-M3 on the
+  [DeepSWE](https://deepswe.datacurve.ai/blog#results) benchmark via mini-swe-agent.
+  Results page at
+  [`/deep-swe-minimax-m3/`](https://entrpi.github.io/misc/deep-swe-minimax-m3/).
 
 ## Conventions
 
