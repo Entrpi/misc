@@ -21,6 +21,10 @@ represent a snapshot of work that's expected to move on.
   [DeepSWE](https://deepswe.datacurve.ai/blog#results) benchmark via mini-swe-agent.
   Results page at
   [`/deep-swe-minimax-m3/`](https://entrpi.github.io/misc/deep-swe-minimax-m3/).
+- `deepswe-scenarios/` — descriptive catalog of the DeepSWE benchmark *itself*: all 113
+  tasks summarized, with breakdowns by language, behavior, project, and hidden-test-suite
+  size, plus a searchable per-task index. Page at
+  [`/deepswe-scenarios/`](https://entrpi.github.io/misc/deepswe-scenarios/).
 
 ## Conventions
 
