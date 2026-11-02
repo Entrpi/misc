@@ -25,6 +25,9 @@ represent a snapshot of work that's expected to move on.
   tasks summarized, with breakdowns by language, behavior, project, and hidden-test-suite
   size, plus a searchable per-task index. Page at
   [`/deepswe-scenarios/`](https://entrpi.github.io/misc/deepswe-scenarios/).
+- `star-race/` — star growth of the 10 most-starred GitHub repos on Star History, measured
+  from each repo's 10th, 100th or 1,000th star, with REA highlighted. Page at
+  [`/star-race/`](https://entrpi.github.io/misc/star-race/).
 
 ## Conventions
 
