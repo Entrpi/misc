@@ -28,6 +28,10 @@ represent a snapshot of work that's expected to move on.
 - `star-race/` — star growth of the 10 most-starred GitHub repos on Star History, measured
   from each repo's 10th, 100th or 1,000th star, with REA highlighted. Page at
   [`/star-race/`](https://entrpi.github.io/misc/star-race/).
+- `rune-review/` — verified end-to-end architecture review of the
+  [Rune](https://github.com/anomalyco/rune) Rust GPU UI framework at `dev` rev `1571ad57`, with a
+  ranked plan for a better system. Page at
+  [`/rune-review/`](https://entrpi.github.io/misc/rune-review/).
 
 ## Conventions
 
