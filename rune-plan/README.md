@@ -8,6 +8,8 @@ is done and how to check it.
 
 Published page: **<https://entrpi.github.io/misc/rune-plan/>**
 
+The roadmap is posted for the maintainers as [anomalyco/rune#267](https://github.com/anomalyco/rune/issues/267).
+
 ## What's here
 
 - **`index.html`**: self-contained page (inline CSS and JS). Fonts load from Google Fonts. It
