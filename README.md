@@ -32,6 +32,9 @@ represent a snapshot of work that's expected to move on.
   [Rune](https://github.com/anomalyco/rune) Rust GPU UI framework at `dev` rev `1571ad57`, with a
   ranked plan for a better system. Page at
   [`/rune-review/`](https://entrpi.github.io/misc/rune-review/).
+- `rune-plan/` — a proposed plan to bring Rune to 10/10 in each area the review scored: 748
+  items in 16 themes over five phases, searchable by theme, phase and area. Page at
+  [`/rune-plan/`](https://entrpi.github.io/misc/rune-plan/).
 
 ## Conventions
 
