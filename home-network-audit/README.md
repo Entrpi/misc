@@ -20,7 +20,7 @@ video's tap rig as a bench tier, closes its gaps, and puts an always-on whole-ho
 front of it.
 
 The plan is hardware-neutral. Collapsed asides give notes for MikroTik RouterOS and TP-Link
-Wi-Fi 7 access points.
+Wi-Fi 7 access points, with Ubiquiti UniFi as a comparison point.
 
 The commands and the vendor asides are untested drafts. Check them on your own gear before you
 rely on them.

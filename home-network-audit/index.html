@@ -503,6 +503,13 @@ footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--ru
             <li>MAC to switch port: <code>/interface bridge host</code>.</li>
           </ul>
         </details>
+        <details class="aside">
+          <summary>Aside: Ubiquiti UniFi, for comparison</summary>
+          <ul>
+            <li>The Client Devices list in UniFi Network already joins MAC, address, VLAN, and switch port or access point and SSID. On RouterOS you join three tables yourself.</li>
+            <li>Set a fixed IP per client in that list. Pull the list through the controller API if the interface offers no export.</li>
+          </ul>
+        </details>
       </div>
     </div>
 
@@ -526,6 +533,16 @@ footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--ru
             <li>The built-in RouterOS DNS server has no practical per-client query log. Run a separate resolver.</li>
             <li>IPv6 rules live under <code>/ipv6 firewall</code>. Repeat the redirect and blocks there.</li>
             <li>UPnP: <code>/ip upnp</code>. While it is on, its mappings appear as dynamic NAT rules.</li>
+          </ul>
+        </details>
+        <details class="aside">
+          <summary>Aside: Ubiquiti UniFi, for comparison</summary>
+          <ul>
+            <li>VLANs are Networks. Recent UniFi Network versions use a zone-based firewall, and one policy can cover IPv4 and IPv6. RouterOS keeps two separate rule tables.</li>
+            <li>DNS redirect: a destination NAT rule in the gateway's NAT settings. Older versions lack this in the interface.</li>
+            <li>Like RouterOS, the gateway gives no practical per-client DNS query log. Run a separate resolver.</li>
+            <li>The gateway's mDNS proxy repeats discovery across VLANs. It changes what devices can find, so record its setting. Turn it off for the <code>iot</code> and <code>bench</code> networks during an audit.</li>
+            <li>UPnP is a gateway setting, off by default.</li>
           </ul>
         </details>
       </div>
@@ -589,6 +606,16 @@ ethtool -K eth1 gro off lro off gso off tso off rx off tx off rxvlan off</code><
             <li>Not checked on real devices yet.</li>
           </ul>
         </details>
+        <details class="aside">
+          <summary>Aside: Ubiquiti UniFi, for comparison</summary>
+          <ul>
+            <li>Port mirroring is a per-port setting on UniFi switches. Mirror the gateway uplink port to the sensor port. Check whether your gateway model can mirror its own built-in ports. If not, mirror on the first switch.</li>
+            <li>Quick looks: the Flows and traffic-identification views list per-client destinations, and gateways and access points can run <code>tcpdump</code> over SSH. Recent versions can also export flows as NetFlow or IPFIX. The built-in views use the vendor's own classification, so use the mirror for evidence.</li>
+            <li>The same CPU limit applies: traffic switched in hardware does not reach the gateway's capture tools.</li>
+            <li>Port isolation is a per-port switch setting. Network-level isolation is one checkbox per network.</li>
+            <li>Main difference from RouterOS: fewer capture controls, but less to configure. RouterOS can stream sniffed packets to the sensor (TZSP). UniFi has no equivalent in the interface.</li>
+          </ul>
+        </details>
       </div>
     </div>
 
@@ -610,6 +637,15 @@ ethtool -K eth1 gro off lro off gso off tso off rx off tx off rxvlan off</code><
             <li>One IoT SSID mapped to the <code>iot</code> VLAN, client isolation on, 2.4 GHz and 5 GHz only, multi-link operation off for that SSID.</li>
             <li>6 GHz requires WPA3, so nothing on that band can be decrypted from the air.</li>
             <li>Access point management goes on <code>mgmt</code>. If a controller or cloud service manages them, audit that traffic too.</li>
+          </ul>
+        </details>
+        <details class="aside">
+          <summary>Aside: Ubiquiti UniFi, for comparison</summary>
+          <ul>
+            <li>UniFi Wi-Fi 7 access points are also PoE-powered, some at higher PoE classes. The same rule applies: mirror the switch port, no inline tap.</li>
+            <li>Per SSID you can choose the bands, turn multi-link operation on or off, and turn on client device isolation.</li>
+            <li>Multicast enhancement converts multicast to unicast, and multicast and broadcast control filters it. Both change what a wired capture shows. Record them, and turn them off on the audited SSID.</li>
+            <li>Access points allow SSH, so a short <code>tcpdump</code> on the access point can show client-to-client traffic that never reaches the wire.</li>
           </ul>
         </details>
       </div>
@@ -683,6 +719,14 @@ nmap -6 -sS -sV -oA scan-v6 &lt;target-v6&gt;</code></pre>
           <ul>
             <li>MikroTik devices send neighbour discovery (MNDP, UDP 5678) on their interfaces by default. Expect it in captures. Limit it in <code>/ip neighbor discovery-settings</code>.</li>
             <li>Check <code>/ip cloud</code>, <code>/ip service</code>, the MAC server and RoMON settings, and record what each device contacts.</li>
+          </ul>
+        </details>
+        <details class="aside">
+          <summary>Aside: Ubiquiti UniFi, for comparison</summary>
+          <ul>
+            <li>UniFi gear talks more by default than RouterOS gear. Expect device discovery broadcasts (UDP 10001), inform traffic from every device to the controller (TCP 8080), STUN, firmware checks, and cloud traffic when remote access is on.</li>
+            <li>Record the remote access and analytics settings, then capture what the controller and gateway still contact with both turned off.</li>
+            <li>A controller that manages everything is itself a high-value device. Put it on <code>mgmt</code> and give it a scorecard.</li>
           </ul>
         </details>
       </div>
