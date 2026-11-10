@@ -35,6 +35,10 @@ represent a snapshot of work that's expected to move on.
 - `rune-plan/` — a proposed plan to bring Rune to 10/10 in each area the review scored: 748
   items in 16 themes over five phases, searchable by theme, phase and area. Page at
   [`/rune-plan/`](https://entrpi.github.io/misc/rune-plan/).
+- `home-network-audit/` — a build plan for auditing every device on a home and lab network:
+  an always-on whole-home sensor, a bench tier for single devices, and a scorecard that ends
+  as a firewall allowlist. Page at
+  [`/home-network-audit/`](https://entrpi.github.io/misc/home-network-audit/).
 
 ## Conventions
 
