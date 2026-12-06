@@ -39,6 +39,11 @@ represent a snapshot of work that's expected to move on.
   an always-on whole-home sensor, a bench tier for single devices, and a scorecard that ends
   as a firewall allowlist. Page at
   [`/home-network-audit/`](https://entrpi.github.io/misc/home-network-audit/).
+- `eidetic-engine-review/` — holistic end-to-end review and optimal rearchitecture blueprint
+  for [Eidetic Engine (`ee`)](https://github.com/Dicklesworthstone/eidetic_engine_cli) at
+  `main` rev `48c1c7515` (`v0.19.0 + 742`), including how it fits inside the
+  [Agent Flywheel](https://agent-flywheel.com/presentation) ecosystem. Page at
+  [`/eidetic-engine-review/`](https://entrpi.github.io/misc/eidetic-engine-review/).
 
 ## Conventions
 
