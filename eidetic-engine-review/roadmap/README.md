@@ -11,8 +11,10 @@ Published page: **<https://entrpi.github.io/misc/eidetic-engine-review/roadmap/>
 
 The roadmap is posted for the maintainer as
 [Dicklesworthstone/eidetic_engine_cli#91](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/91).
-None of the 146 issues is filed yet. The plan's own rule is to file them in small batches, paced by the
-maintainer's response.
+The first batch of five is filed: VER-12 as [#92](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/92), VER-13 as [#93](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/93), VER-15 as
+[#94](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/94), VER-01 as [#95](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/95) and VER-03 as [#96](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/96). Each was checked again at upstream
+main `8428d8932` before filing, and the issue text on this page is the text that was filed. The rest
+follow in small batches, paced by the maintainer's response.
 
 ## What's here
 
