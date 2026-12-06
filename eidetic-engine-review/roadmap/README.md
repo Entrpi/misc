@@ -9,7 +9,9 @@ suggested direction, when it is done and how to verify it.
 
 Published page: **<https://entrpi.github.io/misc/eidetic-engine-review/roadmap/>**
 
-None of these issues is filed upstream yet. The plan's own rule is to file them in small batches, paced by the
+The roadmap is posted for the maintainer as
+[Dicklesworthstone/eidetic_engine_cli#91](https://github.com/Dicklesworthstone/eidetic_engine_cli/issues/91).
+None of the 146 issues is filed yet. The plan's own rule is to file them in small batches, paced by the
 maintainer's response.
 
 ## What's here
@@ -19,6 +21,8 @@ maintainer's response.
   wave, theme and filing batch. It also lists the owner decisions, the measurement gates, the tracked work and the
   review record. It has light and dark themes.
 - **`ROADMAP.md`**: the same plan in Markdown, without the issue bodies.
+- **`charts/`**: the three charts the roadmap issue shows, each in a light and a dark version: each area's score
+  by wave with ranges, issues per wave by severity, and the largest source files.
 
 ## How it was made
 
