@@ -44,6 +44,10 @@ represent a snapshot of work that's expected to move on.
   `main` rev `48c1c7515` (`v0.19.0 + 742`), including how it fits inside the
   [Agent Flywheel](https://agent-flywheel.com/presentation) ecosystem. Page at
   [`/eidetic-engine-review/`](https://entrpi.github.io/misc/eidetic-engine-review/).
+- `eidetic-engine-review/roadmap/` — the issue plan to bring `ee` to 10/10 in each area the review scored: 146
+  issues under 10 tracking issues and one umbrella issue, in 9 waves, with owner decisions, measurement gates and a
+  filing pace the maintainer sets. Page at
+  [`/eidetic-engine-review/roadmap/`](https://entrpi.github.io/misc/eidetic-engine-review/roadmap/).
 
 ## Conventions
 

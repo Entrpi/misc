@@ -7,6 +7,9 @@ Published page: **<https://entrpi.github.io/misc/eidetic-engine-review/>**
 ## What's here
 
 - **`index.html`**: self-contained single-file HTML report (inline CSS, SVG, and JS; zero external asset pipeline; dark/light mode toggle and print stylesheet).
+- **`roadmap/`**: the issue plan, which replaces the report's four-wave roadmap. It lists every issue to file to bring `ee` to 10/10:
+  146 issues under 10 tracking issues and one umbrella issue, in 9 waves. Page at
+  [`/eidetic-engine-review/roadmap/`](https://entrpi.github.io/misc/eidetic-engine-review/roadmap/); see [`roadmap/README.md`](roadmap/README.md).
 
 ## How it was made
 
