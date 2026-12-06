@@ -23,12 +23,12 @@ maintainer's response.
 ## How it was made
 
 Claude agents wrote each issue from the review and re-read every cited line at `48c1c7515`. Gemini 4 Neon, from
-another lab, re-checked all 702 citations. It refuted none and found 83 details to correct: 81 were applied, and 2
-were declined because the source showed otherwise. A five-model panel from four other labs (GPT-6.2 Astra, GPT-6.2
-Sol, Kimi K3.1, Muse Wonder Full and Gemini 4 Neon) reviewed the plan against the code, and Fable 5.2 ruled on every
-point. Neon then re-checked the 31 bodies that were new or rewritten after the ruling, and its corrections were
-applied. Nothing was compiled or run, because the repository forbids local cargo builds. Every claim comes from
-reading the source.
+another lab, re-checked all 702 citations. It refuted none, corrected 35 line ranges, and proposed 76 other
+corrections: 74 were applied, and 2 were declined because the source showed otherwise. A five-model panel from four
+other labs (GPT-6.2 Astra, GPT-6.2 Sol, Kimi K3.1, Muse Wonder Full and Gemini 4 Neon) reviewed the plan against the
+code, and Fable 5.2 ruled on every point. Neon then re-checked the 31 bodies that were new or rewritten after the
+ruling, and its corrections were applied. Nothing was compiled or run, because the repository forbids local cargo
+builds. Every claim comes from reading the source.
 
 The score path ends near 8.8, not 10. The panel rejected an earlier forecast of 10 on every line as circular. 10
 stays the target, and each line names the evidence it still needs.
