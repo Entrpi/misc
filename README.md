@@ -48,6 +48,10 @@ represent a snapshot of work that's expected to move on.
   issues under 10 tracking issues and one umbrella issue, in 9 waves, with owner decisions, measurement gates and a
   filing pace the maintainer sets. Page at
   [`/eidetic-engine-review/roadmap/`](https://entrpi.github.io/misc/eidetic-engine-review/roadmap/).
+- `eidetic-engine-review/deep-review-2/` — a second, blind review of `ee` at `main` rev `57dafe1d5`, made without
+  reading the first: scores on the bar and 14 core areas, an optimal-system design, a plan in 6 stages, and 22
+  interface mockups joined into one [clickable prototype](https://entrpi.github.io/misc/eidetic-engine-review/deep-review-2/mockups/prototype.html). Page at
+  [`/eidetic-engine-review/deep-review-2/`](https://entrpi.github.io/misc/eidetic-engine-review/deep-review-2/).
 
 ## Conventions
 

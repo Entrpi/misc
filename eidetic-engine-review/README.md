@@ -10,6 +10,11 @@ Published page: **<https://entrpi.github.io/misc/eidetic-engine-review/>**
 - **`roadmap/`**: the issue plan, which replaces the report's four-wave roadmap. It lists every issue to file to bring `ee` to 10/10:
   146 issues under 10 tracking issues and one umbrella issue, in 9 waves. Page at
   [`/eidetic-engine-review/roadmap/`](https://entrpi.github.io/misc/eidetic-engine-review/roadmap/); see [`roadmap/README.md`](roadmap/README.md).
+- **`deep-review-2/`**: a second review at `57dafe1d5` (8 December 2026), made blind to this one and to the issue
+  plan, so the two can be compared. It has a report, a plan in 6 stages (also as `PLAN.md`) and 22 interface
+  mockups joined into one [clickable prototype](https://entrpi.github.io/misc/eidetic-engine-review/deep-review-2/mockups/prototype.html). Page at
+  [`/eidetic-engine-review/deep-review-2/`](https://entrpi.github.io/misc/eidetic-engine-review/deep-review-2/);
+  see [`deep-review-2/README.md`](deep-review-2/README.md).
 
 ## How it was made
 
